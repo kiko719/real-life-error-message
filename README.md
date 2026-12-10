@@ -1,5 +1,6 @@
 # Real Life Error Message — Brain.exe Stopped Responding
 
+[![make.fun · u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/kiko719/real-life-error-message/rank.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/kiko719/real-life-error-message/reward.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
